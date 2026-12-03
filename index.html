@@ -457,6 +457,15 @@
   .op-onboard li{margin-bottom:8px}
   .op-hidden-engine{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
   footer.op-foot{text-align:center;font-size:13px;opacity:.7;margin-top:6px}
+  /* D system brand mark (rebrand, Dec 2026): bright banana-yellow D,
+     shared across the free office suite. Header, footer and finish screen. */
+  .d-mark{width:38px;height:38px;border-radius:11px;flex:none}
+  .op-head .d-mark{width:44px;height:44px;border-radius:13px}
+  #viewDashboard .op-head .d-mark{width:30px;height:30px;border-radius:9px}
+  .d-foot{display:flex;align-items:center;justify-content:center;gap:9px;margin-top:22px;color:var(--muted);font-size:12.5px;text-align:center}
+  .d-foot img{width:26px;height:26px;border-radius:8px}
+  .d-finish{display:flex;align-items:center;justify-content:center;gap:9px;margin-top:14px;font-size:12.5px;color:var(--muted)}
+  .d-finish img{width:26px;height:26px;border-radius:8px}
   /* One-screen dashboard pass (Dean, 22 Nov 2026): the whole working
      dashboard fits on one phone screen — no scrolling to make a GIF. */
   #viewDashboard .op-wrap{padding:10px 10px 84px}
@@ -477,6 +486,7 @@
 <div class="view" id="viewLanding">
   <div class="info-wrap">
     <div class="op-head">
+      <img class="d-mark" src="d-logo.svg" alt="D logo">
       <img src="icon.svg" alt="FitGif logo">
       <div><h1>FitGif</h1><p>Any video. The perfect GIF. Never trimmed.</p></div>
     </div>
@@ -495,11 +505,13 @@
       <li><b>FitGif Pro:</b> 7-day free trial, then A$4.99/month via PayPal. Pro is <b>ad-free</b> and unlocks <b>every size</b>. Cancel any time in the app — no phone call, no email.</li>
     </ul>
     <button type="button" class="btn btn-lime info-cta" data-go-dashboard>Make a GIF &rarr;</button>
+    <div class="d-foot"><img src="d-logo.svg" alt="D logo"><span>FitGif &bull; Part of the D system</span></div>
   </div>
 </div>
 <div class="view active" id="viewDashboard">
   <div class="op-wrap">
     <div class="op-head">
+      <img class="d-mark" src="d-logo.svg" alt="D logo">
       <img src="icon.svg" alt="FitGif logo">
       <div><h1>FitGif</h1><p>Any video. The perfect GIF. Never trimmed.</p></div>
     </div>
@@ -628,6 +640,7 @@
             <button class="btn btn-ghost" id="againBtn">Make another</button>
           </div>
           <p class="download-note">Your GIF is saved when you tap Save, or use Save to Photos to put it in your gallery as well.</p>
+          <div class="d-finish"><img src="d-logo.svg" alt="D logo"><span>FitGif &bull; Part of the D system</span></div>
         </div>
       
     </section>
@@ -645,7 +658,7 @@
       </div>
     </div>
     <footer>Max length follows your size — about 1 minute per 10 MB • Short clips used whole • Longer video? Pick your window with the scrub bar at the top • <button type="button" class="btn btn-ghost btn-sm" data-go-landing style="min-height:32px;padding:4px 10px">← Back to info &amp; how it works</button>
-    <footer class="op-foot">FitGif &bull; Works entirely in your browser &bull; Your whole clip is kept &mdash; the length is never trimmed &bull; <button type="button" class="btn btn-ghost btn-sm" data-go-landing style="min-height:32px;padding:4px 10px">How it works &amp; pricing</button></footer>
+    <footer class="op-foot"><img class="d-mark" src="d-logo.svg" alt="D logo" style="width:22px;height:22px;border-radius:7px;vertical-align:-6px;margin-right:7px">FitGif &bull; Part of the D system &bull; Works entirely in your browser &bull; Your whole clip is kept &mdash; the length is never trimmed &bull; <button type="button" class="btn btn-ghost btn-sm" data-go-landing style="min-height:32px;padding:4px 10px">How it works &amp; pricing</button></footer>
   </div>
 </div>
 

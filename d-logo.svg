@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="D logo">
+  <rect x="3" y="3" width="94" height="94" rx="24" fill="#FFDF00"/>
+  <rect x="3" y="3" width="94" height="94" rx="24" fill="none" stroke="#65A30D" stroke-width="5"/>
+  <path d="M31 21 H52 a29 29 0 0 1 0 58 H31 Z" fill="#1A2E05"/>
+  <path d="M42 33 H51 a17 17 0 0 1 0 34 H42 Z" fill="#FFDF00"/>
+</svg>
